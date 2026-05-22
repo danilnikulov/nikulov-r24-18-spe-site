@@ -1,0 +1,183 @@
+/* General Styles */
+:root {
+    --primary-color: #4169e1; /* Royal blue */
+    --secondary-color: #ffffff;
+    --text-dark: #333333;
+    --text-light: #ffffff;
+    --background-dark: #3a5fcd;
+    --border-color: #333;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: #f4f7f6; /* Light background for the page */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Header Styles */
+header {
+    background-color: royalblue;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+    header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+.logo a {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+    nav ul li {
+        margin-left: 95px;
+    }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+        }
+
+.user-icon a {
+    font-size: 30px;
+    color: white;
+}
+
+/* Canvas Page Styles */
+.canvas-container {
+    display: flex;
+    align-items: flex-start; /* Align items to the top */
+    padding-top: 20px;
+    min-height: 80vh; /* Ensure substantial height before footer */
+}
+
+.toolbar {
+    width: 80px; /* Fixed width for the toolbar */
+    background-color: var(--secondary-color);
+    border-right: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+    box-shadow: 2px 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.tool-icon {
+    width: 50px;
+    height: 50px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 10px;
+    background-color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border-radius: 4px;
+}
+
+    .tool-icon:hover {
+        background-color: #ddd;
+    }
+
+    .tool-icon img {
+        width: 60%;
+        height: 60%;
+        pointer-events: none; /* Prevent image from interfering with click events */
+    }
+
+    .tool-icon.active {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+    }
+
+.canvas-wrapper {
+    flex-grow: 1; /* Allow canvas to take remaining width */
+    padding: 20px;
+    text-align: center;
+}
+
+.canvas-title {
+    font-size: 3em;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+#drawingCanvas {
+    border: 2px solid var(--border-color);
+    background-color: var(--secondary-color);
+    cursor: crosshair; /* Change cursor over the canvas */
+    width: 100%; /* Make canvas responsive within its container */
+    max-width: 800px; /* Max width for the canvas */
+    height: auto; /* Maintain aspect ratio */
+}
+
+/* Footer Styles */
+footer {
+    background-color: royalblue;
+    color: white;
+    padding: 30px 0;
+    margin-top: auto;
+}
+
+    footer .container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .container txt{
+        margin-right:50px;
+    }
+
+    .container .txt p{
+        font-size:20px;
+        font-weight:600;
+    }
+
+.container .contact-details p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.container .logo-footer {
+    font-size: 56px;
+    font-weight: 700;
+    margin-left: 50px;
+}

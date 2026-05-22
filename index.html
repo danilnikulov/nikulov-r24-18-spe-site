@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawel - Регистрация</title>
+    <link rel="stylesheet" href="style/style.css">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <div class="container">
+            <div class="image-section"></div>
+            <div class="form-section">
+                <h1>DRAWEL</h1>
+                <input type="text"
+                       class="input-field"
+                       placeholder="Логин"
+                       v-model="login">
+                <input type="password"
+                       class="input-field"
+                       placeholder="Пароль"
+                       v-model="password">
+                <input type="email"
+                       class="input-field"
+                       placeholder="Почта"
+                       v-model="email">
+                <button class="login-button"
+                        @click="goToNextPage"
+                        :disabled="password.length <= 5">
+                    ВОЙТИ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const { createApp } = Vue;
+
+        createApp({
+            data() {
+                return {
+                    login: '',
+                    password: '',
+                    email: ''
+                }
+            },
+            methods: {
+                goToNextPage() {
+                    if (this.password.length > 5) {
+                        window.location.href = 'index2.html';
+                    }
+                }
+            }
+        }).mount('#app');
+    </script>
+</body>
+</html>
